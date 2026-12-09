@@ -3,7 +3,7 @@
 
 Computer Science graduate from the **Islamic University in Uganda (IUIU)** (2022–2025) with practical experience administering physical and virtual servers, managing LAN/WAN/WLAN/VPN infrastructure, supporting business applications, developing software and databases, and applying cybersecurity controls across Windows and Linux environments.
 
-- **Location:** Mbale / Uganda
+- **Location:** Uganda
 - **Phone:** 0785 644 053 / 0757 066 304
 - **Email:** abdulrahimmuzamir@gmail.com
 - **GitHub:** [github.com/Abdulrahimmuzamirmafabi](https://github.com/Abdulrahimmuzamirmafabi)
